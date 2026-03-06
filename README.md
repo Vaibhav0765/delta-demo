@@ -5,4 +5,4 @@ This is Demo for Git &amp; Github class.
 Vaibhav Gaware
 
 # Student
-Kunal Student
+delta Student
